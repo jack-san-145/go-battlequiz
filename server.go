@@ -1,4 +1,4 @@
-// A small multiplayer TCP quiz game server
+// A simple multiplayer TCP quiz game server
 package main
 
 import (
